@@ -1,0 +1,65 @@
+.search {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.catalog {
+  padding: 16px 24px;
+
+  &__header {
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  &__search-field {
+    width: 400px;
+  }
+  &__container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 16px;
+  }
+
+  &__card {
+    cursor: pointer;
+    text-align: center;
+
+    &_year {
+      margin-top: -10px;
+      font-weight: 500;
+    }
+
+    &_img {
+      width: 180px;
+      min-width: 180px;
+      height: 300px;
+      background: lightgrey;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+  }
+}
+
+::ng-deep.mat-mdc-form-field {
+  .mat-mdc-text-field-wrapper {
+    height: 40px;
+    background-color: lightgrey !important;
+    border-radius: 8px !important;
+  }
+  .mdc-line-ripple {
+    display: none !important;
+  }
+  .mat-mdc-text-field-wrapper {
+    display: block;
+    flex: initial !important;
+  }
+  .mat-mdc-form-field-infix {
+    align-items: center;
+    padding: 12px 0 !important;
+  }
+}

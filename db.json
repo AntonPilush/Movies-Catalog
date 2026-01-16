@@ -1,0 +1,322 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "title": "Начало",
+      "year": 2010,
+      "genres": [
+        "фантастика",
+        "боевик",
+        "триллер",
+        "драма",
+        "детектив"
+      ],
+      "rating": 8.7,
+      "description": "Вор крадёт корпоративные секреты с помощью технологии проникновения в сны.",
+      "poster": "https://avatars.mds.yandex.net/get-kinopoisk-image/1629390/8ab9a119-dd74-44f0-baec-0629797483d7/300x450"
+    },
+    {
+      "id": 2,
+      "title": "Побег из Шоушенка",
+      "year": 1994,
+      "genres": [
+        "драма",
+        "криминал"
+      ],
+      "rating": 9.3,
+      "description": "Два заключённых находят надежду и дружбу в тюрьме.",
+      "poster": "https://avatars.mds.yandex.net/get-kinopoisk-image/1599028/0b76b2a2-d1c7-4f04-a284-80ff7bb709a4/300x450"
+    },
+    {
+      "id": 3,
+      "title": "Крёстный отец",
+      "year": 1972,
+      "genres": [
+        "криминал",
+        "драма"
+      ],
+      "rating": 9.2,
+      "description": "История мафиозной семьи и передачи власти от отца к сыну.",
+      "poster": "https://avatars.mds.yandex.net/get-kinopoisk-image/10703959/ebf237d7-64a3-4b75-98f1-d228d54658e5/300x450"
+    },
+    {
+      "id": 4,
+      "title": "Тёмный рыцарь",
+      "year": 2008,
+      "genres": [
+        "боевик",
+        "криминал",
+        "драма",
+        "триллер"
+      ],
+      "rating": 9.0,
+      "description": "Бэтмен противостоит безумному преступнику Джокеру.",
+      "poster": "https://avatars.mds.yandex.net/get-kinopoisk-image/1599028/0fa5bf50-d5ad-446f-a599-b26d070c8b99/300x450"
+    },
+    {
+      "id": 5,
+      "title": "Криминальное чтиво",
+      "year": 1994,
+      "genres": [
+        "криминал",
+        "драма"
+      ],
+      "rating": 8.9,
+      "description": "Переплетающиеся истории преступного мира Лос-Анджелеса.",
+      "poster": "https://avatars.mds.yandex.net/get-kinopoisk-image/4716873/0a07a903-9025-4aff-bf7c-46bbb175888c/300x450"
+    },
+    {
+      "id": 6,
+      "title": "Бойцовский клуб",
+      "year": 1999,
+      "genres": [
+        "драма",
+        "триллер"
+      ],
+      "rating": 8.8,
+      "description": "Офисный работник создаёт подпольный бойцовский клуб.",
+      "poster": "https://avatars.mds.yandex.net/get-ott/1672343/2a0000019a2f25469292045d741a2afdddd3/300x450"
+    },
+    {
+      "id": 7,
+      "title": "Форрест Гамп",
+      "year": 1994,
+      "genres": [
+        "драма",
+        "романтика"
+      ],
+      "rating": 8.8,
+      "description": "Простой человек становится свидетелем ключевых событий истории США.",
+      "poster": "https://avatars.mds.yandex.net/get-kinopoisk-image/1599028/3560b757-9b95-45ec-af8c-623972370f9d/300x450"
+    },
+    {
+      "id": 8,
+      "title": "Матрица",
+      "year": 1999,
+      "genres": [
+        "боевик",
+        "фантастика"
+      ],
+      "rating": 8.7,
+      "description": "Хакер узнаёт, что реальность — это иллюзия.",
+      "poster": "https://avatars.mds.yandex.net/get-kinopoisk-image/4774061/cf1970bc-3f08-4e0e-a095-2fb57c3aa7c6/300x450"
+    },
+    {
+      "id": 9,
+      "title": "Славные парни",
+      "year": 1990,
+      "genres": [
+        "криминал",
+        "драма"
+      ],
+      "rating": 8.7,
+      "description": "Взлёт и падение гангстера в мафиозном мире.",
+      "poster": "https://avatars.mds.yandex.net/get-ott/223007/2a0000019852173ec91d90e4d536838e6e8c/300x450"
+    },
+    {
+      "id": 10,
+      "title": "Властелин колец: Братство Кольца",
+      "year": 2001,
+      "genres": [
+        "фэнтези",
+        "приключения",
+        "боевик"
+      ],
+      "rating": 8.8,
+      "description": "Хоббит отправляется уничтожить могущественное кольцо.",
+      "poster": "https://avatars.mds.yandex.net/get-kinopoisk-image/6201401/a2d5bcae-a1a9-442f-8195-f5373a5ba77f/300x450"
+    },
+    {
+      "id": 11,
+      "title": "Властелин колец: Две крепости",
+      "year": 2002,
+      "genres": [
+        "фэнтези",
+        "приключения",
+        "боевик"
+      ],
+      "rating": 8.8,
+      "description": "Братство разделено, но борьба продолжается.",
+      "poster": "https://avatars.mds.yandex.net/get-kinopoisk-image/6201401/772093e4-7f68-49aa-a805-d654693aee26/300x450"
+    },
+    {
+      "id": 12,
+      "title": "Властелин колец: Возвращение короля",
+      "year": 2003,
+      "genres": [
+        "фэнтези",
+        "приключения",
+        "боевик"
+      ],
+      "rating": 9.0,
+      "description": "Решающая битва за Средиземье.",
+      "poster": "https://avatars.mds.yandex.net/get-kinopoisk-image/4303601/e410c71f-baa1-4fe5-bb29-aedb4662f49b/300x450"
+    },
+    {
+      "id": 13,
+      "title": "Звёздные войны: Новая надежда",
+      "year": 1977,
+      "genres": [
+        "фантастика",
+        "приключения",
+        "боевик"
+      ],
+      "rating": 8.6,
+      "description": "Юноша присоединяется к борьбе с Галактической Империей.",
+      "poster": "https://avatars.mds.yandex.net/get-kinopoisk-image/1600647/9bdc6690-de82-4a8c-a114-aa3a353bc1da/300x450"
+    },
+    {
+      "id": 14,
+      "title": "Звёздные войны: Империя наносит ответный удар",
+      "year": 1980,
+      "genres": [
+        "фантастика",
+        "приключения",
+        "боевик"
+      ],
+      "rating": 8.7,
+      "description": "Повстанцы терпят поражения в борьбе с Империей.",
+      "poster": "https://avatars.mds.yandex.net/get-kinopoisk-image/6201401/42f4a53f-b353-4700-bbb7-525837c46630/300x450"
+    },
+    {
+      "id": 15,
+      "title": "Звёздные войны: Возвращение джедая",
+      "year": 1983,
+      "genres": [
+        "фантастика",
+        "приключения",
+        "боевик"
+      ],
+      "rating": 8.3,
+      "description": "Финальная битва повстанцев с Империей.",
+      "poster": "https://avatars.mds.yandex.net/get-kinopoisk-image/6201401/1ae91486-01cd-424e-8562-119a73add1e6/300x450"
+    },
+    {
+      "id": 16,
+      "title": "Интерстеллар",
+      "year": 2014,
+      "genres": [
+        "фантастика",
+        "драма",
+        "приключения"
+      ],
+      "rating": 8.6,
+      "description": "Группа исследователей ищет новый дом для человечества.",
+      "poster": "https://avatars.mds.yandex.net/get-kinopoisk-image/1600647/430042eb-ee69-4818-aed0-a312400a26bf/300x450"
+    },
+    {
+      "id": 17,
+      "title": "Гладиатор",
+      "year": 2000,
+      "genres": [
+        "боевик",
+        "драма",
+        "приключения"
+      ],
+      "rating": 8.5,
+      "description": "Римский генерал становится гладиатором.",
+      "poster": "https://avatars.mds.yandex.net/get-kinopoisk-image/1599028/7c3460dc-344d-433f-8220-f18d86c8397d/300x450"
+    },
+    {
+      "id": 18,
+      "title": "Титаник",
+      "year": 1997,
+      "genres": [
+        "романтика",
+        "драма"
+      ],
+      "rating": 7.9,
+      "description": "Любовная история на фоне катастрофы.",
+      "poster": "https://avatars.mds.yandex.net/get-kinopoisk-image/10592371/7f0e6761-4635-46ad-b804-59d5cf1ae85c/300x450"
+    },
+    {
+      "id": 19,
+      "title": "Парк Юрского периода",
+      "year": 1993,
+      "genres": [
+        "приключения",
+        "фантастика",
+        "триллер"
+      ],
+      "rating": 8.2,
+      "description": "Динозавры возвращаются к жизни.",
+      "poster": "https://avatars.mds.yandex.net/get-kinopoisk-image/1599028/0d072841-8c4d-40ac-82bc-36e743ef49f5/300x450"
+    },
+    {
+      "id": 20,
+      "title": "Король Лев",
+      "year": 1994,
+      "genres": [
+        "анимация",
+        "драма",
+        "приключения"
+      ],
+      "rating": 8.5,
+      "description": "Львенок принимает свое предназначение.",
+      "poster": "https://avatars.mds.yandex.net/get-kinopoisk-image/1704946/60aa1abc-b754-4817-ad9c-0bcda427a12b/300x450"
+    },
+    {
+      "id": 21,
+      "title": "Молчание ягнят",
+      "year": 1991,
+      "genres": [
+        "триллер",
+        "криминал",
+        "драма"
+      ],
+      "rating": 8.6,
+      "description": "ФБР обращается за помощью к опасному маньяку.",
+      "poster": "https://avatars.mds.yandex.net/get-kinopoisk-image/6201401/9c655ce1-2b59-4941-97aa-f9e928ed0ff4/300x450"
+    },
+    {
+      "id": 22,
+      "title": "Семь",
+      "year": 1995,
+      "genres": [
+        "криминал",
+        "триллер"
+      ],
+      "rating": 8.6,
+      "description": "Маньяк убивает по мотивам семи смертных грехов.",
+      "poster": "https://avatars.mds.yandex.net/get-kinopoisk-image/1773646/9ce4716c-dd27-435b-8a3a-f833ad859052/300x450"
+    },
+    {
+      "id": 23,
+      "title": "Спасти рядового Райана",
+      "year": 1998,
+      "genres": [
+        "война",
+        "драма"
+      ],
+      "rating": 8.6,
+      "description": "Отряд солдат отправляется на опасное задание.",
+      "poster": "https://avatars.mds.yandex.net/get-kinopoisk-image/10703859/6bf087f7-a3eb-429f-8844-ace4db6be417/300x450"
+    },
+    {
+      "id": 24,
+      "title": "Зелёная миля",
+      "year": 1999,
+      "genres": [
+        "драма",
+        "фэнтези"
+      ],
+      "rating": 8.6,
+      "description": "Тюремный охранник встречает необычного заключенного.",
+      "poster": "https://avatars.mds.yandex.net/get-kinopoisk-image/1599028/4057c4b8-8208-4a04-b169-26b0661453e3/300x450"
+    },
+    {
+      "id": 25,
+      "title": "Храброе сердце",
+      "year": 1995,
+      "genres": [
+        "война",
+        "драма"
+      ],
+      "rating": 8.3,
+      "description": "Шотландский воин поднимает восстание.",
+      "poster": "https://avatars.mds.yandex.net/get-kinopoisk-image/1704946/ce82bed6-15de-4d5c-aa68-fae55556e39f/300x450"
+    }
+  ]
+}
+
+

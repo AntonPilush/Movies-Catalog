@@ -1,0 +1,28 @@
+<div class="catalog">
+  <div class="catalog__header">
+    <h1 class="catalog__title">Каталог фильмов</h1>
+    <mat-form-field class="catalog__search-field">
+      <input
+        matInput
+        type="text"
+        [(ngModel)]="searchValue"
+        (ngModelChange)="search($event)"
+        placeholder="Поиск фильмов..."
+      />
+      @if (searchValue) {
+      <button matSuffix matIconButton aria-label="Clear" (click)="searchValue = ''">
+        <mat-icon svgIcon="iconClose"></mat-icon>
+      </button>
+      }
+    </mat-form-field>
+  </div>
+
+  <div class="catalog__container">
+    <div (click)="open(movie)" *ngFor="let movie of filteredMovies" class="catalog__card">
+      <!--      <img [src]="movie.poster" class="catalog__card_img">-->
+      <div class="catalog__card_img"></div>
+      <h3 class="catalog__card_title">{{ movie.title }}</h3>
+      <div class="catalog__card_year">{{ movie.year }}</div>
+    </div>
+  </div>
+</div>

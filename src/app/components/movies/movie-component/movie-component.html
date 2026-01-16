@@ -1,0 +1,27 @@
+<div class="movie-card">
+  <div class="movie-card__content">
+    <button class="movie-card__close" (click)="close()">
+      <mat-icon svgIcon="iconClose"></mat-icon>
+    </button>
+<!--    <img [src]="data.poster" class="catalog__card_img"/>-->
+    <div class="movie-card__img"></div>
+    <div class="movie-card__info">
+      <h2 class="movie-card__title">{{ data.title }}
+      </h2>
+      <div class="movie-card__year">{{ data.year }}</div>
+      <p class="movie-card__henres">
+        <mat-chip-set>
+          @for (genre of data.genres; track genre) {
+          <mat-chip>
+          {{ genre }}
+          </mat-chip>
+          }
+        </mat-chip-set>
+      </p>
+      <p class="movie-card__description">{{ data.description }}</p>
+
+    </div>
+
+    <mat-chip class="movie-card__rating" disabled><strong>{{data.rating}}</strong></mat-chip>
+  </div>
+</div>
